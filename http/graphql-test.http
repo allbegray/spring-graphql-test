@@ -1,0 +1,31 @@
+### 학생 단건 조회
+GRAPHQL http://localhost:8080/graphql
+
+query {
+    student(id:1) {
+        id
+        name,
+        courses {
+            id
+            name
+        }
+    }
+}
+
+### 모든 학생 조회
+GRAPHQL http://localhost:8080/graphql
+
+query {
+    students {
+        id
+        name,
+        courses {
+            id
+            name
+            teacher {
+                id
+                name
+            }
+        }
+    }
+}

@@ -1,0 +1,31 @@
+type Query {
+    student(id: ID!): Student
+    students : [Student!]!
+}
+
+type Student {
+    id:ID!
+    name: String!
+    courses:[Course!]!
+}
+
+type Teacher {
+    id: ID!
+    name: String!
+    subject: Subject!
+}
+
+enum Subject {
+    KOREAN
+    ENGLISH
+    MATH
+    SCIENCE
+    HISTORY
+}
+
+type Course {
+    id:ID!
+    name: String!
+    teacher: Teacher!
+    students: [Student!]!
+}
